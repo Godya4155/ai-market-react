@@ -1,0 +1,123 @@
+.home {
+  min-height: calc(100vh - 160px);
+  display: grid;
+  place-items: center;
+  padding: 70px 20px 90px;
+}
+
+.content {
+  width: min(100%, 980px);
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 8px 13px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(124, 92, 255, 0.1);
+  color: #b9abff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.content h1 {
+  max-width: 820px;
+  margin: 0 auto;
+  font-size: clamp(42px, 7vw, 78px);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.content > p {
+  max-width: 680px;
+  margin: 26px auto 0;
+  color: #aeb4c8;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+.primaryButton,
+.secondaryButton {
+  padding: 14px 20px;
+  border-radius: 13px;
+  text-decoration: none;
+  font-weight: 800;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.primaryButton {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.secondaryButton {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+  transform: translateY(-2px);
+}
+
+.secondaryButton:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 58px;
+}
+
+.features article {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--card);
+  text-align: left;
+}
+
+.features strong,
+.features span {
+  display: block;
+}
+
+.features strong {
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+
+.features span {
+  color: #8d94aa;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 720px) {
+  .home {
+    padding-top: 45px;
+  }
+
+  .content h1 {
+    font-size: clamp(38px, 13vw, 58px);
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+}

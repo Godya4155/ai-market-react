@@ -20,7 +20,7 @@ function Header(){
 
   function logout(){localStorage.removeItem("user");navigate("/login")}
   return <header className={styles.header}>
-    <Link to="/catalog" className={styles.logo}><span>AI</span>Market</Link>
+    <Link to="/" className={styles.logo}><span>AI</span>Market</Link>
     <nav className={styles.nav}>
       <Link to="/catalog">Каталог</Link>
       <Link to="/cart" className={styles.cart}>Корзина <b>{cartCount}</b></Link>
