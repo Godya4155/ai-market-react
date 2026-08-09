@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Manrope', Arial, sans-serif;
+  color: #f5f7ff;
+  background: #080a12;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --accent: #7c5cff;
+  --accent-2: #27d7b7;
+  --card: rgba(19, 22, 36, .78);
+  --border: rgba(255,255,255,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body,#root{min-height:100%;margin:0}
+body{min-width:320px;background:
+  radial-gradient(circle at 10% 10%, rgba(124,92,255,.16), transparent 28%),
+  radial-gradient(circle at 90% 20%, rgba(39,215,183,.10), transparent 25%),
+  #080a12;color:#f5f7ff}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.app{min-height:100vh;display:flex;flex-direction:column}
+.main{flex:1;padding-top:86px}
+::selection{background:#7c5cff;color:white}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b16"/><stop offset="1" stop-color="#6366f1"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="70"/></filter></defs>
+<rect width="1200" height="800" rx="54" fill="url(#g)"/><circle cx="980" cy="130" r="210" fill="#6366f1" opacity=".38" filter="url(#blur)"/><circle cx="190" cy="690" r="180" fill="#ffffff" opacity=".10" filter="url(#blur)"/>
+<rect x="70" y="65" width="160" height="54" rx="27" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".18"/><text x="150" y="101" text-anchor="middle" font-family="Arial" font-size="22" fill="white" font-weight="700">Midjourney</text>
+<text x="70" y="360" font-family="Arial" font-size="82" fill="white" font-weight="800">Midjourney</text><text x="74" y="430" font-family="Arial" font-size="30" fill="#ffffff" opacity=".72">AI subscription marketplace</text>
+<rect x="70" y="610" width="290" height="92" rx="28" fill="#ffffff"/><text x="215" y="667" text-anchor="middle" font-family="Arial" font-size="32" fill="#10111b" font-weight="800">Mega</text>
+<g transform="translate(930 490)"><circle r="108" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".22" stroke-width="2"/><path d="M-42 8 C-20-55 40-55 55-3 C68 43 22 72-22 56 C-53 44-65 27-42 8Z" fill="none" stroke="white" stroke-width="14" stroke-linecap="round"/><circle cx="-16" cy="0" r="8" fill="white"/><circle cx="24" cy="0" r="8" fill="white"/></g>
+</svg>

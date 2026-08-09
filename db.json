@@ -1,0 +1,286 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": 1,
+      "title": "ChatGPT Plus",
+      "brand": "OpenAI",
+      "price": 1990,
+      "stock": 20,
+      "category": "Чат-ассистенты",
+      "description": "Универсальный ИИ для учёбы, текста, идей, кода и повседневных задач. Подходит тем, кто хочет один сервис почти для всего.",
+      "characteristics": "GPT-уровень моделей • Работа с файлами • Генерация изображений • Быстрые ответы",
+      "image": "/images/ai/1-2.svg",
+      "badge": "Популярное",
+      "colors": [
+        {
+          "name": "Starter",
+          "value": "#10a37f",
+          "images": [
+            "/images/ai/1-1.svg"
+          ]
+        },
+        {
+          "name": "Pro",
+          "value": "#19c37d",
+          "images": [
+            "/images/ai/1-2.svg"
+          ]
+        },
+        {
+          "name": "Ultra",
+          "value": "#6ee7b7",
+          "images": [
+            "/images/ai/1-3.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Claude Pro",
+      "brand": "Anthropic",
+      "price": 1890,
+      "stock": 20,
+      "category": "Чат-ассистенты",
+      "description": "Спокойный и внимательный помощник для длинных текстов, анализа документов, конспектов и аккуратного программирования.",
+      "characteristics": "Большой контекст • Анализ документов • Проекты • Приоритетный доступ",
+      "image": "/images/ai/2-2.svg",
+      "badge": "Популярное",
+      "colors": [
+        {
+          "name": "Basic",
+          "value": "#d97757",
+          "images": [
+            "/images/ai/2-1.svg"
+          ]
+        },
+        {
+          "name": "Pro",
+          "value": "#e89c7e",
+          "images": [
+            "/images/ai/2-2.svg"
+          ]
+        },
+        {
+          "name": "Max",
+          "value": "#f5c2ad",
+          "images": [
+            "/images/ai/2-3.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Grok Premium",
+      "brand": "xAI",
+      "price": 1590,
+      "stock": 20,
+      "category": "Чат-ассистенты",
+      "description": "Быстрый ИИ с живой подачей для поиска идей, обсуждения новостей, генерации текстов и ответов без лишней формальности.",
+      "characteristics": "Онлайн-поиск • Генерация изображений • Быстрый режим • Расширенные лимиты",
+      "image": "/images/ai/3-2.svg",
+      "badge": "Новинка",
+      "colors": [
+        {
+          "name": "Lite",
+          "value": "#64748b",
+          "images": [
+            "/images/ai/3-1.svg"
+          ]
+        },
+        {
+          "name": "Premium",
+          "value": "#334155",
+          "images": [
+            "/images/ai/3-2.svg"
+          ]
+        },
+        {
+          "name": "Premium+",
+          "value": "#111827",
+          "images": [
+            "/images/ai/3-3.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Kiro Pro",
+      "brand": "AWS",
+      "price": 1490,
+      "stock": 20,
+      "category": "Для разработчиков",
+      "description": "AI-среда для разработки: помогает проектировать функции, писать код по спецификациям и поддерживать порядок в большом проекте.",
+      "characteristics": "Spec-driven подход • IDE-ассистент • Автоматизация задач • Работа с проектом",
+      "image": "/images/ai/4-2.svg",
+      "badge": "Новинка",
+      "colors": [
+        {
+          "name": "Free",
+          "value": "#8b5cf6",
+          "images": [
+            "/images/ai/4-1.svg"
+          ]
+        },
+        {
+          "name": "Pro",
+          "value": "#6d28d9",
+          "images": [
+            "/images/ai/4-2.svg"
+          ]
+        },
+        {
+          "name": "Team",
+          "value": "#4c1d95",
+          "images": [
+            "/images/ai/4-3.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Midjourney",
+      "brand": "Midjourney",
+      "price": 2390,
+      "stock": 20,
+      "category": "Генерация изображений",
+      "description": "Нейросеть для эффектных иллюстраций, постеров, концепт-артов и визуальных экспериментов по текстовому описанию.",
+      "characteristics": "Высокое качество • Стилизация • Вариации • Коммерческое использование",
+      "image": "/images/ai/5-2.svg",
+      "badge": "Популярное",
+      "colors": [
+        {
+          "name": "Basic",
+          "value": "#ec4899",
+          "images": [
+            "/images/ai/5-1.svg"
+          ]
+        },
+        {
+          "name": "Standard",
+          "value": "#a855f7",
+          "images": [
+            "/images/ai/5-2.svg"
+          ]
+        },
+        {
+          "name": "Mega",
+          "value": "#6366f1",
+          "images": [
+            "/images/ai/5-3.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Perplexity Pro",
+      "brand": "Perplexity",
+      "price": 1790,
+      "stock": 20,
+      "category": "Поиск и исследования",
+      "description": "Умный поисковик с источниками. Быстро собирает информацию, сравнивает варианты и помогает готовить исследования.",
+      "characteristics": "Ответы со ссылками • Pro Search • Анализ файлов • Выбор моделей",
+      "image": "/images/ai/6-2.svg",
+      "badge": "Новинка",
+      "colors": [
+        {
+          "name": "Personal",
+          "value": "#22c1c3",
+          "images": [
+            "/images/ai/6-1.svg"
+          ]
+        },
+        {
+          "name": "Pro",
+          "value": "#14b8a6",
+          "images": [
+            "/images/ai/6-2.svg"
+          ]
+        },
+        {
+          "name": "Enterprise",
+          "value": "#0f766e",
+          "images": [
+            "/images/ai/6-3.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "GitHub Copilot",
+      "brand": "GitHub",
+      "price": 1090,
+      "stock": 20,
+      "category": "Для разработчиков",
+      "description": "Помощник программиста прямо в редакторе: дописывает код, объясняет ошибки и помогает быстрее разбираться в проекте.",
+      "characteristics": "Автодополнение • Chat в IDE • Code review • Поддержка популярных языков",
+      "image": "/images/ai/7-2.svg",
+      "badge": "Новинка",
+      "colors": [
+        {
+          "name": "Individual",
+          "value": "#64748b",
+          "images": [
+            "/images/ai/7-1.svg"
+          ]
+        },
+        {
+          "name": "Pro",
+          "value": "#24292f",
+          "images": [
+            "/images/ai/7-2.svg"
+          ]
+        },
+        {
+          "name": "Business",
+          "value": "#111827",
+          "images": [
+            "/images/ai/7-3.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Runway AI",
+      "brand": "Runway",
+      "price": 2490,
+      "stock": 20,
+      "category": "Видео и дизайн",
+      "description": "Набор AI-инструментов для генерации и монтажа видео, удаления фона, анимации изображений и творческих роликов.",
+      "characteristics": "Text-to-video • Image-to-video • Монтаж • Визуальные эффекты",
+      "image": "/images/ai/8-2.svg",
+      "badge": "Новинка",
+      "colors": [
+        {
+          "name": "Standard",
+          "value": "#f97316",
+          "images": [
+            "/images/ai/8-1.svg"
+          ]
+        },
+        {
+          "name": "Pro",
+          "value": "#ef4444",
+          "images": [
+            "/images/ai/8-2.svg"
+          ]
+        },
+        {
+          "name": "Unlimited",
+          "value": "#7c3aed",
+          "images": [
+            "/images/ai/8-3.svg"
+          ]
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

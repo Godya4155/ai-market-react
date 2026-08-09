@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';import styles from './FooterPage.module.css';
+function FooterPage(){return <footer className={styles.footer}><div><Link className={styles.logo} to="/catalog"><span>AI</span>Market</Link><p>Учебный магазин подписок на нейросети. Сделано на React с любопытством и небольшим количеством магии.</p></div><nav><Link to="/catalog">Каталог</Link><Link to="/cart">Корзина</Link><Link to="/login">Войти</Link></nav><small>© {new Date().getFullYear()} AI Market</small></footer>}export default FooterPage;
