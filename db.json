@@ -1,8 +1,15 @@
 {
-  "users": [],
+  "users": [
+    {
+      "name": "test",
+      "email": "test@gmail.com",
+      "password": "test",
+      "id": "Vy6Ko-w-Jv0"
+    }
+  ],
   "products": [
     {
-      "id": 1,
+      "id": "1",
       "title": "ChatGPT Plus",
       "brand": "OpenAI",
       "price": 1990,
@@ -18,26 +25,29 @@
           "value": "#10a37f",
           "images": [
             "/images/ai/1-1.svg"
-          ]
+          ],
+          "price": 990
         },
         {
           "name": "Pro",
           "value": "#19c37d",
           "images": [
             "/images/ai/1-2.svg"
-          ]
+          ],
+          "price": 1990
         },
         {
           "name": "Ultra",
           "value": "#6ee7b7",
           "images": [
             "/images/ai/1-3.svg"
-          ]
+          ],
+          "price": 2990
         }
       ]
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "Claude Pro",
       "brand": "Anthropic",
       "price": 1890,
@@ -53,26 +63,29 @@
           "value": "#d97757",
           "images": [
             "/images/ai/2-1.svg"
-          ]
+          ],
+          "price": 990
         },
         {
           "name": "Pro",
           "value": "#e89c7e",
           "images": [
             "/images/ai/2-2.svg"
-          ]
+          ],
+          "price": 1890
         },
         {
           "name": "Max",
           "value": "#f5c2ad",
           "images": [
             "/images/ai/2-3.svg"
-          ]
+          ],
+          "price": 2890
         }
       ]
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "Grok Premium",
       "brand": "xAI",
       "price": 1590,
@@ -88,26 +101,29 @@
           "value": "#64748b",
           "images": [
             "/images/ai/3-1.svg"
-          ]
+          ],
+          "price": 990
         },
         {
           "name": "Premium",
           "value": "#334155",
           "images": [
             "/images/ai/3-2.svg"
-          ]
+          ],
+          "price": 1590
         },
         {
           "name": "Premium+",
           "value": "#111827",
           "images": [
             "/images/ai/3-3.svg"
-          ]
+          ],
+          "price": 2590
         }
       ]
     },
     {
-      "id": 4,
+      "id": "4",
       "title": "Kiro Pro",
       "brand": "AWS",
       "price": 1490,
@@ -123,26 +139,29 @@
           "value": "#8b5cf6",
           "images": [
             "/images/ai/4-1.svg"
-          ]
+          ],
+          "price": 990
         },
         {
           "name": "Pro",
           "value": "#6d28d9",
           "images": [
             "/images/ai/4-2.svg"
-          ]
+          ],
+          "price": 1490
         },
         {
           "name": "Team",
           "value": "#4c1d95",
           "images": [
             "/images/ai/4-3.svg"
-          ]
+          ],
+          "price": 2490
         }
       ]
     },
     {
-      "id": 5,
+      "id": "5",
       "title": "Midjourney",
       "brand": "Midjourney",
       "price": 2390,
@@ -177,7 +196,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": "6",
       "title": "Perplexity Pro",
       "brand": "Perplexity",
       "price": 1790,
@@ -212,7 +231,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": "7",
       "title": "GitHub Copilot",
       "brand": "GitHub",
       "price": 1090,
@@ -247,7 +266,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": "8",
       "title": "Runway AI",
       "brand": "Runway",
       "price": 2490,
